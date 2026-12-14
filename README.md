@@ -82,7 +82,5 @@ Limites principales : questions générées automatiquement (certaines trop vagu
 - Modèle d'embedding plus performant en multilingue (BGE-M3, multilingual-e5).
 - Comparaison de plusieurs tailles de chunk et annotation humaine pour valider le juge.
  
-## Auteur
- 
-Prénom Nom – Master 2 – Établissement – Année universitaire 2026-2027
+
  
